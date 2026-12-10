@@ -2,7 +2,8 @@
     "tools": [
         "web_search",
         "visit_webpage",
-        "final_answer"
+        "final_answer",
+        "cm_to_meter"
     ],
     "model": {
         "class": "HfApiModel",

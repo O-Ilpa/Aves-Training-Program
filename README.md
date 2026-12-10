@@ -1,18 +1,15 @@
----
-title: First Agent Template
-emoji: ⚡
-colorFrom: pink
-colorTo: yellow
-sdk: gradio
-sdk_version: 5.23.1
-app_file: app.py
-pinned: false
-tags:
-- smolagents
-- agent
-- smolagent
-- tool
-- agent-course
----
+# Hola mi amigos
+### Welkommen to Omar's first humble agent, if you ain't go no money for an API key, click the close button 
 
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+#### To run this app
+
+#### First setup the virtual environment, then install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+#### You actually thought I was going to tell you how to setup the venv, lame
+
+
+## That's all man go away, and yes I think I mis-spelled "dep
