@@ -12,4 +12,4 @@ pip install -r requirements.txt
 #### You actually thought I was going to tell you how to setup the venv, lame
 
 
-## That's all man go away, and yes I think I mis-spelled "dep
+## That's all man go away, and yes I think I mis-spelled "dependencies"
