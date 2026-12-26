@@ -8,10 +8,4 @@
 
 ### Network & Security basics done. Moving onto Week 2
 
-## Week 2
-
-### Started Unit 2 HuggingFace.
-
-### Started Agentic AI by Andrew Ng. 
-
-## Thank you.
+## Week 2 Done, built an agent that uses the reflection pattern to improves it's output. Moving onto Week 3
